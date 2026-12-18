@@ -1,0 +1,426 @@
+{
+  "10861e8a9835d4144319d23aefa25ea96d0518d56e3ab3fb669756e1ae825987": {
+    "task": "lower_bound",
+    "flag": "termination_or_bounds",
+    "diff": [
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>x) L=mid;"
+    ]
+  },
+  "1d8ebd90e8b1d45a74b22323c02aa7f81f5190f86176211c8ffcb3d6850d067c": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \t\tint mid=L+R>>1;",
+      "+ \t\tint mid=(L+R)>>1;",
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]<=x) L=mid+1;"
+    ]
+  },
+  "2e96229440db367bf4705da13e0391dd61d55c7ed47ec82490986b8432e55576": {
+    "task": "dijkstra",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- \t\tif(u==n) return d;",
+      "+ \t\tif(u==n) return d;}"
+    ]
+  },
+  "3057d9883ac99b6cb6011a5c1009d499e3112f1420b9c14413e0fa29e3d2664b": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>=x) L=mid+1;",
+      "- \treturn L;",
+      "+ \treturn std::min(L,1);"
+    ]
+  },
+  "32f1aaf05b1a1442a4e8a1378fcb9bf4e716273c8449958be2ac43efd14ef60c": {
+    "task": "lower_bound",
+    "flag": "termination_or_bounds",
+    "diff": [
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>x) R=mid;"
+    ]
+  },
+  "35772087ac4be09c7a1e230e070fa7abe24654a7af5f77e5b74b808ed8fe0bbe": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \t\tint mid=L+R>>1;",
+      "+ \t\tint mid=(L+R)/2;",
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]<=x) L=mid+1;"
+    ]
+  },
+  "36bac705bbab3bc24ef6f62dcca1aa388d3de77e2773eb564e01f556defef6a1": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \tint L=0,R=n;",
+      "+ \tint L=0,R=n-1;",
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>=x) R=mid;",
+      "- \t\telse R=mid;",
+      "+ \t\telse L=mid+1;",
+      "- \treturn L;",
+      "+ \treturn L+1;}",
+      "- }"
+    ]
+  },
+  "3a9c21a0774552447e84b9eeb4f98270181329d014d7bce879fed6d6b6d95fbb": {
+    "task": "lower_bound",
+    "flag": "termination_or_bounds",
+    "diff": [
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]<=x) L=mid;"
+    ]
+  },
+  "3d7d209512c41cdd5b9ef110fccc80f5f8c771dcb701fa091bfaa3147ff3d334": {
+    "task": "lower_bound",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- \tint L=0,R=n;",
+      "+ \tint L=0,R=n-1;",
+      "- \t\tint mid=L+R>>1;",
+      "+ \t\tint mid=(L+R)>>1;}"
+    ]
+  },
+  "4018e9ab6cca342857cd8ab52da29605d223ab953b882370d0d09320da470f44": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \tint L=0,R=n;",
+      "+ \tint L=0,R=n-1;",
+      "- \treturn L;",
+      "+ \treturn L+1;"
+    ]
+  },
+  "43f463ce9d0f548abfd2d7c277d25eef9eef97e8e96a18d4486e1e4f7142af11": {
+    "task": "dijkstra",
+    "flag": "logic",
+    "diff": [
+      "- \t\tedges[u].push_back({v,w});",
+      "+ \t\tedges[v].push_back({u,w});",
+      "- \tstd::vector <long long> dis(n+1,1ll<<60);",
+      "+ \tstd::vector <long long> dis(n+1,1e18);"
+    ]
+  },
+  "47435d379bf1d2fced1130c8804b4be923549882cd75fac4fa49ac230f5d6fd7": {
+    "task": "dijkstra",
+    "flag": "logic",
+    "diff": [
+      "- \tfor(int i=0;i<m;++i)",
+      "+ \tfor(int i=0;i<m-1;++i)",
+      "- \t\tif(u==n) return d;",
+      "+ \t\tif(u==n) return d; break;"
+    ]
+  },
+  "58a846576328bbb418ed66c119ad6f8777be320c198b2106cb0cff5ec23f6b29": {
+    "task": "fenwick",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- \t\t\t\ttree[i]+=x;",
+      "+ \t\t\t\ttree[i]+=x;}"
+    ]
+  },
+  "5a1374a65602d757086af63ed67ef18ae704eae92ea10954c5f29d6f3c1dc0f9": {
+    "task": "dijkstra",
+    "flag": "logic",
+    "diff": [
+      "- \tstd::vector <long long> dis(n+1,1ll<<60);",
+      "+ \tstd::vector <long long> dis(n+1,1e18);",
+      "- \t\tif(u==n) return d;",
+      "+ \t\tif(u==n) return d+1;"
+    ]
+  },
+  "5ea8466f232a3c4ff48ccc57d394d14f38739ae15cf9266f147195ab97a954bd": {
+    "task": "fenwick",
+    "flag": "termination_or_bounds",
+    "diff": [
+      "- \tstd::vector <long long> tree(n+1);",
+      "+ \tstd::vector <long long> tree(n);",
+      "- \t\t\tfor(;i<=n;i+=i&-i)",
+      "+ \t\t\tfor(;i<n;i+=i&-i)"
+    ]
+  },
+  "64548a1b975fcb4529b9a7c76266740bbfcf06cbdeb34b06a5b0d60b22bfe9ae": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \t\tint mid=L+R>>1;",
+      "+ \t\tint mid=(L+R)/2;",
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>x) L=mid+1;"
+    ]
+  },
+  "691b01569309099c2e9c2eefdda6d64ddde09ef902b6df4f30ce4725cd4acdf5": {
+    "task": "lower_bound",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- int solve_lower_bound(std::istream &in)",
+      "+ int solve_lower_bound(std::cin)",
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]<=x) L=mid+1;"
+    ]
+  },
+  "6bc6948639d19c8102c49e1b1ae07afa2633fe8c9449356df2223671f53f7dbd": {
+    "task": "fenwick",
+    "flag": "logic",
+    "diff": [
+      "- \t\t\tfor(;i<=n;i+=i&-i)",
+      "+ \t\t\tfor(;i<=n;i+=(i&-i))",
+      "- \t\t\tfor(;i;i-=i&-i)",
+      "+ \t\t\tfor(;i>1;i-=i&-i)"
+    ]
+  },
+  "7cd6ecfb6ea439fb041f1afb51cd6f26eca6a5a58b19dd5b99a853160dc78a4b": {
+    "task": "knapsack",
+    "flag": "logic",
+    "diff": [
+      "- \t\tfor(int j=W;j>=w;--j)",
+      "+ \t\tfor(int j=w;j<=W;++j)",
+      "- \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v);",
+      "+ \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v*2);"
+    ]
+  },
+  "83212bf1abc09bb8333effef83db5cc9261919d600daaa08783fa30c431537ec": {
+    "task": "lower_bound",
+    "flag": "termination_or_bounds",
+    "diff": [
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]<x) L=mid;",
+      "- \treturn L;",
+      "+ \treturn std::min(L,1);"
+    ]
+  },
+  "84bc6379960eb215b04b4ee77193b4f9eb09b6e47352b2b1919103ce9de1c44a": {
+    "task": "knapsack",
+    "flag": "logic",
+    "diff": [
+      "- \t\tfor(int j=W;j>=w;--j)",
+      "+ \t\tfor(int j=w;j<=W;++j)",
+      "- \treturn dp[W];",
+      "+ \treturn dp.back();"
+    ]
+  },
+  "909322924203bed9d1c2d3e6b0bbc73a6988cd4e20801edc91314fbd1c3402a8": {
+    "task": "lis",
+    "flag": "logic",
+    "diff": [
+      "- \t\tauto pos=std::lower_bound(tail.begin(),tail.end(),x);",
+      "+ \t\tauto pos=std::upper_bound(tail.begin(),tail.end(),x);",
+      "- \t\tif(pos==tail.end()) tail.push_back(x);",
+      "+ \t\tif(pos==tail.end() || *pos != x) tail.push_back(x);"
+    ]
+  },
+  "96388dbaef4fca6e0eeb894cc96e393666e130493f43d2dc956209ea0e51f16b": {
+    "task": "lower_bound",
+    "flag": "termination_or_bounds",
+    "diff": [
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]<x) L=mid;",
+      "- \treturn L;",
+      "+ \treturn L+1;"
+    ]
+  },
+  "9997acf6aa74b95b526a1e3fdb66fc563bc933a2eb94d3b0e841f00cefba7842": {
+    "task": "knapsack",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- \tfor(int i=0;i<n;++i)",
+      "+ \tfor(int i=0;i<n-1;++i)",
+      "- \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v);",
+      "+ \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v); if (j >= w) { dp[j] = std::max(dp[j], dp[j - w] + v); }"
+    ]
+  },
+  "aa1a2fe5eb851326fe23b6b4772be035e29a3d4080cf34cfa381083d22e3fa30": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \tint L=0,R=n;",
+      "+ \tint L=0,R=n-1;",
+      "- \t\tint mid=L+R>>1;",
+      "+ \t\tint mid=(L+R)>>1;"
+    ]
+  },
+  "aae6eb59ec641fce3936d454ab686df7ce9789656cdbd7a327ed7ec7194053e5": {
+    "task": "lower_bound",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- int solve_lower_bound(std::istream &in)",
+      "+ int solve_lower_bound(std::cin)",
+      "- \treturn L;",
+      "+ \treturn L+1;"
+    ]
+  },
+  "b0d7011286e07c40ec6b017bedb5afe6113ff9ac5c3347b8c8b2d39a7a59c38f": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>=x) L=mid+1;"
+    ]
+  },
+  "c1681107a8f5b89ed14eea9d2d8a89110deb49d94e8c7f9548308a175b492ac1": {
+    "task": "lower_bound",
+    "flag": "termination_or_bounds",
+    "diff": [
+      "- \tint L=0,R=n;",
+      "+ \tint L=0,R=n-1;",
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]<x) L=mid;"
+    ]
+  },
+  "c4f3c9bd64808f5bf5c03214e21fc2d7006d55b6c33bed5b57132156005a7022": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \tint L=0,R=n;",
+      "+ \tint L=0,R=n-1;",
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>=x) R=mid;",
+      "- \t\telse R=mid;",
+      "+ \t\telse L=mid+1;"
+    ]
+  },
+  "c770c7c64c3cc2fc31893f25abf56b935a3c8efe4c4653d51d583bfecff6ea6b": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \t\tint mid=L+R>>1;",
+      "+ \t\tint mid=(L+R)>>1;",
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>x) L=mid+1;"
+    ]
+  },
+  "cafaebb29a92fd42f16a8824a93b6cfa0dc9a8f4e125851a8b59dfe09b33f6b8": {
+    "task": "lower_bound",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- int solve_lower_bound(std::istream &in)",
+      "+ int solve_lower_bound(std::cin)",
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>x) L=mid+1;"
+    ]
+  },
+  "d15e50451d0c6ce27b38cedf0621c5ad5b36811f9f75bd3986b203da8ec38a68": {
+    "task": "lower_bound",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- \treturn L;",
+      "+ \treturn L;}"
+    ]
+  },
+  "d56370c08f39cf13a04e1d0f54fc822c7fd9dce4522bcc011a56ff7d7cecc895": {
+    "task": "knapsack",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- \t\tfor(int j=W;j>=w;--j)",
+      "+ \t\tfor(int j=W;j>w;--j)",
+      "- \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v);",
+      "+ \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v); if (j >= w) { dp[j] = std::max(dp[j], dp[j - w] + v); }"
+    ]
+  },
+  "d78eb37feef9ee7a1f2910b2edc19444752c42cb914d5fcab39a01d74f1b5cc9": {
+    "task": "knapsack",
+    "flag": "logic",
+    "diff": [
+      "- \t\tfor(int j=W;j>=w;--j)",
+      "+ \t\tfor(int j=w;j<=W;++j)",
+      "- \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v);",
+      "+ \t\t\tdp[j] = std::max(dp[j], dp[j - w] + v);"
+    ]
+  },
+  "d8548b072be5684cd2f93c5b59ec840329c897f86836025c62a5eb6cc47d73a7": {
+    "task": "lower_bound",
+    "flag": "logic",
+    "diff": [
+      "- \t\tif(a[mid]<x) L=mid+1;",
+      "+ \t\tif(a[mid]>=x) R=mid;",
+      "- \t\telse R=mid;",
+      "+ \t\telse L=mid+1;",
+      "- \treturn L;",
+      "+ \treturn L+1;}",
+      "- }"
+    ]
+  },
+  "dbf8158257b8a07db0540cb362ff3a543ced7f8889b9a45fc04b2dcab055e66f": {
+    "task": "lower_bound",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- int solve_lower_bound(std::istream &in)",
+      "+ int solve_lower_bound(std::cin)",
+      "- \tint L=0,R=n;",
+      "+ \tint L=0,R=n-1;"
+    ]
+  },
+  "eb6af80d4731d83ae54f1b2e7859903535fe2d85cda820c56317ddbc09fc492d": {
+    "task": "knapsack",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- \t\tfor(int j=W;j>=w;--j)",
+      "- \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v);",
+      "+ \t\tfor(int j=w;j<=W;++j)",
+      "+ \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v); if (j >= w) { dp[j] = std::max(dp[j], dp[j - w] + v); }"
+    ]
+  },
+  "eb8f369f026f07493acb13ed0aec1236f3bee9f7b1eb1d9df81670c9e6a38c5c": {
+    "task": "dijkstra",
+    "flag": "logic",
+    "diff": [
+      "- \tstd::vector <long long> dis(n+1,1ll<<60);",
+      "+ \tstd::vector <long long> dis(n+1,1e18);",
+      "- \t\tif(u==n) return d;",
+      "+ \t\tif(u==n&&d>0) return d;"
+    ]
+  },
+  "ec65ce397752dd14cd9da344293d237aa6f56410c9b406bf3d0459c6b4c8bbb2": {
+    "task": "dijkstra",
+    "flag": "logic",
+    "diff": [
+      "- \tfor(int i=0;i<m;++i)",
+      "+ \tfor(int i=0;i<m-1;++i)",
+      "- \tstd::vector <long long> dis(n+1,1ll<<60);",
+      "+ \tstd::vector <long long> dis(n+1,1e18);"
+    ]
+  },
+  "ee839a64ff5b4fcaabf5e22af9b888360351513783094e75644411edeacad0a9": {
+    "task": "knapsack",
+    "flag": "syntax_or_type",
+    "diff": [
+      "- \t\tfor(int j=W;j>=w;--j)",
+      "+ \t\tfor(int j=w;j<=W;++j)",
+      "- \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v);",
+      "+ \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v,dp[j]);"
+    ]
+  },
+  "eeb4fae94e42b0234a1d61bd4283d0aa0c07a83b533b6796a9f48200a65dabab": {
+    "task": "knapsack",
+    "flag": "logic",
+    "diff": [
+      "- \t\tfor(int j=W;j>=w;--j)",
+      "+ \t\tfor(int j=W;j>w;--j)",
+      "- \t\t\tdp[j]=std::max(dp[j],dp[j-w]+v);",
+      "+ \t\t\tdp[j] = std::max(dp[j], dp[j - w] + v);"
+    ]
+  },
+  "efebe3a37d7eae82d2191a762fde59935cc856122b9120fe42fac75f5c0e43ee": {
+    "task": "knapsack",
+    "flag": "logic",
+    "diff": [
+      "- \t\tfor(int j=W;j>=w;--j)",
+      "+ \t\tfor(int j=w;j<=W;++j)",
+      "- \treturn dp[W];",
+      "+ \treturn *std::max_element(dp.begin(), dp.end());"
+    ]
+  },
+  "fcdf99e94f852f05b3369a6505658bc148974554a46697bb4782b53bab6280d4": {
+    "task": "dijkstra",
+    "flag": "logic",
+    "diff": [
+      "- \t\t\tif(d+w<dis[v])",
+      "+ \t\t\tif(d+w<dis[v]&&dis[v]>=(1ll<<60))"
+    ]
+  }
+}
